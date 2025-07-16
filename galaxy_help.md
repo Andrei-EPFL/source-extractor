@@ -2,7 +2,6 @@
 description: Tool to extract luminous sources from astronomical sky images
 long_description: Tool to extract luminous sources from astronomical sky images, based on SEP library
 additional_files:
-- '*.fits'
 ---
 
 
